@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create User</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .box {
+            width: 400px;
+            border: 2px solid black;
+            padding: 20px;
+            margin: 50px auto;
+        }
+
+        .row {
+            margin-bottom: 10px;
+        }
+
+        label {
+            display: inline-block;
+            width: 130px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        input[type="password"],
+        select {
+            width: 200px;
+            padding: 5px;
+        }
+
+        .btn {
+            margin-top: 10px;
+            padding: 5px 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <form method="POST">
+
+        <div class="row">
+            <label>Nombre completo:</label>
+            <input type="text" name="name" placeholder="Nombre completo" required>
+        </div>
+
+        <div class="row">
+            <label>Contraseña:</label>
+            <input type="password" name="password" placeholder="Contraseña">
+        </div>
+
+        <div class="row">
+            <label>Género:</label>
+            <input type="radio" name="genero" value="Masculino"> Masculino
+            <input type="radio" name="genero" value="Femenino"> Femenino
+        </div>
+
+        <div class="row">
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="Email" required>
+        </div>
+
+        <div class="row">
+            <label>Edad:</label>
+            <input type="number" name="age" placeholder="Edad" required>
+        </div>
+
+        <button class="btn" type="submit">Submit</button>
+
+    </form>
+</div>
+
+</body>
+</html>

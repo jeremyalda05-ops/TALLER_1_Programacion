@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit User</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .box {
+            width: 400px;
+            border: 2px solid black;
+            padding: 20px;
+            margin: 50px auto;
+        }
+
+        .row {
+            margin-bottom: 10px;
+        }
+
+        label {
+            display: inline-block;
+            width: 120px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"] {
+            width: 200px;
+            padding: 5px;
+        }
+
+        .btn {
+            margin-top: 10px;
+            padding: 5px 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <form method="POST">
+
+        <div class="row">
+            <label>Nombre:</label>
+            <input type="text" name="name" value="{{ user.name }}" required>
+        </div>
+
+        <div class="row">
+            <label>Email:</label>
+            <input type="email" name="email" value="{{ user.email }}" required>
+        </div>
+
+        <div class="row">
+            <label>Edad:</label>
+            <input type="number" name="age" value="{{ user.age }}" required>
+        </div>
+
+        <button class="btn" type="submit">Actualizar</button>
+
+    </form>
+</div>
+
+</body>
+</html>
+
